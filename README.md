@@ -7,6 +7,15 @@ A fullscreen, GPU-accelerated screensaver for a folder of trading-card images. I
 
 Every effect can be tuned live from an on-screen settings panel, and your settings can be saved as presets.
 
+## In action
+
+| Holo showcase | Slot reels | Effects grid |
+|:---:|:---:|:---:|
+| [<img src="docs/media/holo_showcase.gif" alt="A single card tilting in 3D with rainbow holographic foil, then flipping to the next card" width="260">](docs/media/holo_showcase.mp4) | [<img src="docs/media/slot_reels.gif" alt="Columns of cards spinning like slot-machine reels and stopping on whole rows" width="260">](docs/media/slot_reels.mp4) | [<img src="docs/media/effects_grid.gif" alt="A scrolling card grid with parallax columns, a ripple wave and a colour wave" width="260">](docs/media/effects_grid.mp4) |
+| `--preset holo_card.json` | `--preset slots.json` | parallax + ripple + chromatic wave |
+
+Click a clip to open the full-quality MP4. The clips were recorded at 1280×720, so the presets are zoomed out to fit more cards.
+
 ## Requirements
 
 - Windows 10/11. The screensaver uses the Direct3D 11 SDL renderer and Win32 calls for DPI awareness and memory budgets.

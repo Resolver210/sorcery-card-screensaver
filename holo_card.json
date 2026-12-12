@@ -1,0 +1,19 @@
+{
+  "rotate": true,
+  "order": "shuffle",
+  "seed": 77,
+  "holo_on": true,
+  "holo_size": 0.88,
+  "holo_tilt": 18,
+  "holo_tilt_speed": 0.08,
+  "holo_pattern": "rainbow",
+  "holo_art_only": true,
+  "holo_strength": 0.6,
+  "holo_slide": 0.5,
+  "holo_glare": 0.55,
+  "holo_glitter": 0.6,
+  "holo_shadow": 0.6,
+  "holo_backglow": 0.25,
+  "holo_hold": 20,
+  "holo_flip": 1.2
+}
